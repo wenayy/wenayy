@@ -23,6 +23,17 @@ crossed 3M+ views, native Mac apps, and an internal platform a startup's foundin
 I want to understand how the whole system works, not just one layer of it: agents and LLM workflows, APIs and queues,
 real-time systems, media pipelines, deployment, and the performance and failure modes underneath.
 
+## 🤖 AI engineering
+
+Agent systems I built end to end, each with tests, evals and a demo in its README.
+
+| Project | What it is | Highlights |
+|---|---|---|
+| **[Agora](https://github.com/wenayy/agora-trading-floor)** | Autonomous paper-trading floor where LLM trader agents run portfolios through MCP tools | 4 MCP servers · risk engine the agents cannot bypass · research sub-agent · backtests · React dashboard |
+| **[Meridian](https://github.com/wenayy/meridian-research)** | Deep-research multi-agent system that writes fully cited reports | Planner, parallel researchers, editor, writers · source credibility scoring · citation auditor removes unsupported claims |
+| **[Verity](https://github.com/wenayy/verity-rag)** | Self-verifying agentic RAG engine | Hybrid BM25 + dense retrieval with RRF · corrective retrieval loop · answer verification · eval harness (MRR, nDCG, LLM-as-judge) |
+| **[Nova](https://github.com/wenayy/nova-invoice-audit)** | Multi-agent harness that audits freight invoices against contracts and email | 99.6/100 on its grader · $0 wrongly disputed · the model reads, Python decides · prompt-injection safe |
+
 ## 🚀 Featured work
 
 | Project | What it is | Highlights |
@@ -42,7 +53,6 @@ real-time systems, media pipelines, deployment, and the performance and failure 
 <summary><b>More things I've built</b></summary>
 <br>
 
-- **[Nova](https://github.com/wenayy/nova-invoice-audit)**: AI agents that audit freight invoices against contracts and email; 99.6/100 with $0 wrongly disputed.
 - **[creditlens](https://github.com/wenayy/creditlens)**: credit-risk pipeline on 17.3M rows; SQL features, XGBoost (0.779 AUC), FastAPI scoring, drift monitoring.
 - **[doccheck](https://github.com/wenayy/doccheck)**: AI loan-document checker that extracts KYC and income fields and flags mismatches; runs on Anthropic, OpenAI or DeepSeek.
 - **[yc-outreach](https://github.com/wenayy/yc-outreach)**: pick a YC batch, find founders, write personalised cold emails from one template.
